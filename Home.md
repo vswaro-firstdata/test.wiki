@@ -1,47 +1,202 @@
 {
-  "input": {
-    "sdk": "Java",
-    "testId": "txPrimary",
-    "env": "CERT",
-    "apiKey": "REDACTED_API_KEY",
-    "apiSecret": "REDACTED_API_SECRET",
-    "payload": {
-      "requestType": "PaymentCardSaleTransaction",
-      "transactionAmount": {
-        "total": "12.04",
-        "currency": "USD"
+  "merchantRef": "ffd031516002",
+  "transactionType": "score_only",
+  "originalTransactionType": "transaction/purchase",
+  "originalTransactionId": "fraudFAPI1231231",
+  "amount": "1100",
+  "currencyCode": "USD",
+  "customer": {
+    "id": "125Xasdf57D",
+    "startDate": "2017-01-04",
+    "firstName": "John",
+    "lastName": "Smith",
+    "middleName": "First",
+    "email": "accept@xyz.com",
+    "sessionId": "session-1",
+    "username": "username",
+    "gender": "male",
+    "dateOfBirth": "2017",
+    "address": {
+      "street": "123 Main Street",
+      "street2": "Apartment 123",
+      "stateProvince": "NY",
+      "city": "New York",
+      "country": "US",
+      "phone": {
+        "type": "cell",
+        "number": "212-515-1212"
       },
-      "paymentMethod": {
-        "paymentCard": {
-          "number": "5424180279791732",
-          "securityCode": "977",
-          "expiryDate": {
-            "month": "12",
-            "year": "24"
-          }
-        }
-      }
+      "zipPostalCode": "11375"
     }
   },
-  "results": {
-    "Java": {
-      "error": "malformed json response",
-      "raw": "Error: Command failed: bindings/java/binding.sh  'eyJzZGsiOiJKYXZhIiwidGVzdElkIjoidHhQcmltYXJ5IiwiZW52IjoiQ0VSVCIsImFwaUtleSI6IjFQWkdpcE1lN1BnUUFJQ3k4NXF4aGNuY09FemxIelNZIiwiYXBpU2VjcmV0IjoiOUowb2FYQUFLTzJMQ3dGMiIsInBheWxvYWQiOnsicmVxdWVzdFR5cGUiOiJQYXltZW50Q2FyZFNhbGVUcmFuc2FjdGlvbiIsInRyYW5zYWN0aW9uQW1vdW50Ijp7InRvdGFsIjoiMTIuMDQiLCJjdXJyZW5jeSI6IlVTRCJ9LCJwYXltZW50TWV0aG9kIjp7InBheW1lbnRDYXJkIjp7Im51bWJlciI6IjU0MjQxODAyNzk3OTE3MzIiLCJzZWN1cml0eUNvZGUiOiI5NzciLCJleHBpcnlEYXRlIjp7Im1vbnRoIjoiMTIiLCJ5ZWFyIjoiMjQifX19fX0='\nException in thread \"main\" java.lang.NoClassDefFoundError: io/gsonfire/TypeSelector\n\tat binding$JsonUtils.<clinit>(binding.java:24)\n\tat binding$Tester.<init>(binding.java:90)\n\tat binding.main(binding.java:893)\nCaused by: java.lang.ClassNotFoundException: io.gsonfire.TypeSelector\n\tat java.net.URLClassLoader$1.run(URLClassLoader.java:372)\n\tat java.net.URLClassLoader$1.run(URLClassLoader.java:361)\n\tat java.security.AccessController.doPrivileged(Native Method)\n\tat java.net.URLClassLoader.findClass(URLClassLoader.java:360)\n\tat java.lang.ClassLoader.loadClass(ClassLoader.java:424)\n\tat sun.misc.Launcher$AppClassLoader.loadClass(Launcher.java:308)\n\tat java.lang.ClassLoader.loadClass(ClassLoader.java:357)\n\t... 3 more\n"
+  "billingAddress": {
+    "firstName": "John",
+    "lastName": "Smith",
+    "middleName": "First",
+    "street": "123Mainstreet",
+    "street2": "Apartment 123",
+    "stateProvince": "NY",
+    "city": "NewYork",
+    "country": "CAN",
+    "phone": {
+      "type": "cell",
+      "number": "212-515-1212"
+    },
+    "zipPostalCode": "11375"
+  },
+  "device": {
+    "deviceType": "device/mobile",
+    "deviceId": "BDE000:008945:58AC03:F02569",
+    "networks": [
+      {
+        "networkType": "network/wifi",
+        "ip": "10.201.0.244",
+        "phoneNumber": "302-123-4567",
+        "carrierName": "T-Mobile",
+        "mobileNetworkCode": "004",
+        "subscriptionIdentificationNumber": "123456789",
+        "locationAreaCode": "12345",
+        "cellId": "2224",
+        "standard": "GSM",
+        "mac": "02:00:00:00:00:00",
+        "ssid": "Boston-5G-1",
+        "bssid": "e8:fc:af:fb:4b:8c",
+        "userDefined": {
+          "battery": "5h 10m",
+          "uptime": "0.95",
+          "downtime": "123"
+        }
+      }
+    ],
+    "latitude": 90,
+    "longitude": 90,
+    "imei": "49-015420-323751",
+    "model": "iphone",
+    "manufacturer": "apple",
+    "timezoneOffset": "+02:00",
+    "rooted": false,
+    "malwareDetected": false,
+    "userDefined": {
+      "battery": "5h 10m",
+      "uptime": "0.95",
+      "downtime": "123"
     }
+  },
+  "loyalty": {
+    "id": "LY342XYS",
+    "program": "GOLD",
+    "balance": 200
+  },
+  "payment": {
+    "paymentType": "payment/card",
+    "method": {
+      "methodType": "method/card",
+      "methodId": "123",
+      "methodAlias": "card_method",
+      "card": {
+        "taTokenKey": "ab56",
+        "cardholderName": "John Smith",
+        "cardNumber": "444444444444",
+        "expDate": "122018",
+        "cvv": "Y",
+        "issuer": "Bank of America",
+        "cardReissuedNumber": "3",
+        "taToken": "7591787425749818"
+      },
+      "provider": "apple",
+      "userDefined": {
+        "battery": "5h 10m",
+        "uptime": "0.95"
+      }
+    },
+    "pinPresent": false,
+    "entryMethod": "remote",
+    "issuerResponse": {
+      "code": "000",
+      "status": "approved",
+      "scheme": "visa"
+    },
+    "issuerapprovedAmount": "2468",
+    "issuercardBalance": "1357",
+    "verificationAvs": {
+      "code": "1",
+      "status": "2",
+      "scheme": "3"
+    },
+    "verification3ds": {
+      "code": "4",
+      "status": "approved",
+      "scheme": "6"
+    },
+    "verificationCvv": {
+      "code": "7",
+      "status": "approved",
+      "scheme": "9"
+    },
+    "userDefined": {
+      "failedPinAttempts": "20"
+    }
+  },
+  "merchant": {
+    "merchantUniqueId": "FAPI_TEST",
+    "location": {
+      "locationId": "FAPI_TEST",
+      "merchantAddress": {
+        "street": "123 Main street",
+        "street2": "St",
+        "stateProvince": "NY",
+        "city": "New York",
+        "country": "US",
+        "zipPostalCode": "11375"
+      },
+      "timezoneOffset": "-05:00",
+      "hierarchy": "abc"
+    },
+    "mcc": "7311"
+  },
+  "order": {
+    "shipToAddress": {
+      "phone": "123-123-1234",
+      "address1": "123 Second Ave.",
+      "address2": "222",
+      "city": "Atlanta",
+      "state": "GA",
+      "zip": "30024",
+      "country": "US"
+    },
+    "items": [
+      {
+        "id": "1234",
+        "name": "mouse",
+        "quantity": "6",
+        "unit": 1,
+        "unitPrice": "1299",
+        "categories": [
+          [
+            "Books",
+            "Computer",
+            "Programming"
+          ],
+          [
+            "Books",
+            "Text Books",
+            "Computer Science"
+          ]
+        ],
+        "detailsUrl": "https://mystore.domain/product/978-0444751041",
+        "userDefined": {
+          "weight": "5021.23",
+          "vat": "0.06"
+        }
+      }
+    ],
+    "detailsUrl": "https://mystore.domain/product/978-0555751041",
+    "userDefined": {
+      "delivery": "express",
+      "carrier": "ups"
+    }
+  },
+  "userDefined": {
+    "inauthTransId": "1234"
   }
-}
-
-
-dependencies {
-    compile 'io.swagger:swagger-annotations:1.5.22'
-    compile "com.google.code.findbugs:jsr305:3.0.2"
-    compile 'com.squareup.okhttp3:okhttp:3.14.2'
-    compile 'com.squareup.okhttp3:logging-interceptor:3.14.2'
-    compile 'com.google.code.gson:gson:2.8.5'
-    compile 'io.gsonfire:gson-fire:1.8.3'
-    compile group: 'org.apache.commons', name: 'commons-lang3', version: '3.9'
-    testCompile 'junit:junit:4.12'
-    compileOnly 'org.projectlombok:lombok:1.18.8'
-    annotationProcessor 'org.projectlombok:lombok:1.18.8'
-    compile 'commons-codec:commons-codec:1.14'
 }
