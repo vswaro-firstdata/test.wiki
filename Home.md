@@ -114,3 +114,38 @@ var secret = 'mV9qTfD705gIXKX';I
       "paymentUrl": "https://test.ipg-online.com/connect/gateway/processing?storename=540995300&oid=R-1bff3c85-ea03-47e0-99db-b9b35e76257e&paymentUrlId=9ebe3e1f-7383-4813-9dc0-553375346c4c",
       "transactionId": "84554909167"
     }
+
+
+-----------
+
+
+{
+    "requestType": "PaymentCardPreAuthTransaction",
+    "storeId": "39152208022",
+    "merchantTransactionId": "merchantid-846649040884892",
+    "transactionAmount": {
+        "total": "40",
+        "currency": "MXN"
+    },
+    "transactionOrigin": "ECOM",
+    "paymentMethod": {
+        "paymentCard": {
+            "number": "4539795502344341",
+            "securityCode": "977",
+            "expiryDate": {
+                "month": "12",
+                "year": "25"
+            }
+        }
+    },
+    "order": {
+        "additionalDetails": {
+            "ipgDeferredAuth": "true"
+        }
+    }
+}
+
+
+'l3WlSlcmAGtRl7NfnG56doU0WwQBgRRf'
+
+'kKcKiQ7ZSQV2FX2N'
