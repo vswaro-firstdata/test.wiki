@@ -81,3 +81,23 @@ curl --location --request POST 'https://localhost:8443/ipgrestapi/v2/services/pa
         }
     }
 }'
+
+
+curl --location --request POST 'https://cert.api.firstdata.com/gateway/v2/payment-url' \
+--header 'Content-Type: application/json' \
+--header 'Client-Request-Id: {{ClientRequestId}}' \
+--header 'Api-Key: {{key}}' \
+--header 'Timestamp: {{time}}' \
+--header 'Message-Signature: {{signature}}' \
+--data-raw '{
+    "transactionType": "SALE",
+    "transactionAmount": {
+        "total": 15,
+        "currency": "USD"
+    },
+    "storeId": "540995300",
+    "clientLocale": {
+        "language": "en",
+        "country": "US"
+    }
+}'
