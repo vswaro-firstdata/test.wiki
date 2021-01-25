@@ -152,34 +152,24 @@ var secret = 'mV9qTfD705gIXKX';I
 
 
 
-[2:18 PM] Ahmed, Ishtiaq (Atlanta)
-    curl --location --request POST 'https://cert.api.firstdata.com/gateway/v2/payments' \
---header 'Content-Type: application/json' \
---header 'Client-Request-Id: {​​​​​​​{​​​​​​​ClientRequestId}​​​​​​​}​​​​​​​' \
---header 'Api-Key: {​​​​​​​{​​​​​​​key}​​​​​​​}​​​​​​​' \
---header 'Timestamp: {​​​​​​​{​​​​​​​time}​​​​​​​}​​​​​​​' \
---header 'Message-Signature: {​​​​​​​{​​​​​​​signature}​​​​​​​}​​​​​​​' \
---header 'Cookie: TS0108ee57=0167ad6846782c1c2a88dc0ebd3e770528695352a81cd087612c0790703c4755dbdb335e43c8be43208033cc477a9db7822f5c8e1d' \
---data-raw '{​​​​​​​
- "requestType": "PaymentCardSaleTransaction",
- "merchantTransactionId": "ipgtransactionId-prod_issue1",
-"transactionAmount": {​​​​​​​
-  "total": "0.01",
-  "currency": "USD"
- }​​​​​​​,
-"paymentMethod": {​​​​​​​
- "paymentCard": {​​​​​​​
-      "number": "4035874000424977",
-      "securityCode":"977",
-      "expiryDate": {​​​​​​​
-        "month": "12",
-        "year": "22"
-   }​​​​​​​
-  }​​​​​​​
- }​​​​​​​
-}​​​​​​​
-'
-​[2:18 PM] Ahmed, Ishtiaq (Atlanta)
+{
+    "requestType": "PaymentCardSaleTransaction",
+    "merchantTransactionId": "ipgtransactionId-prod_issue1",
+    "transactionAmount": {
+        "total": "0.01",
+        "currency": "USD"
+    },
+    "paymentMethod": {
+        "paymentCard": {
+            "number": "4035874000424977",
+            "securityCode": "977",
+            "expiryDate": {
+                "month": "12",
+                "year": "22"
+            }
+        }
+    }
+}
     
 
 varkey='1qo4zsXNKtxFF5ciDTBqkAAirjd6hqnF';
