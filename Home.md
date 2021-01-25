@@ -175,3 +175,51 @@ var secret = 'mV9qTfD705gIXKX';I
 varkey='1qo4zsXNKtxFF5ciDTBqkAAirjd6hqnF';
 varsecret='3wjBM7Ejkd2cQbdc'; 
 
+{
+      "clientRequestId": "f237a21e-a937-48b6-a5a2-7f0e99aa084f",
+      "apiTraceId": "rrt-0e69963be1668e75d-d-ea-12439-197597496-1",
+      "ipgTransactionId": "84554910863",
+      "orderId": "R-e76435e1-1f14-458e-8569-09f926db20ab",
+      "transactionType": "SALE",
+      "transactionOrigin": "ECOM",
+      "paymentMethodDetails": {
+        "paymentCard": {
+          "expiryDate": {
+            "month": "12",
+            "year": "2022"
+          },
+          "bin": "403587",
+          "last4": "4977",
+          "brand": "VISA"
+        },
+        "paymentMethodType": "PAYMENT_CARD"
+      },
+      "country": "Germany",
+      "terminalId": "1588390",
+      "merchantId": "939650001885",
+      "merchantTransactionId": "ipgtransactionId-prod_issue1",
+      "transactionTime": 1611602619,
+      "approvedAmount": {
+        "total": 0.01,
+        "currency": "USD",
+        "components": {
+          "subtotal": 0.01
+        }
+      },
+      "transactionStatus": "APPROVED",
+      "schemeTransactionId": "011025162334659",
+      "processor": {
+        "referenceNumber": "84554910863 ",
+        "authorizationCode": "OK9702",
+        "responseCode": "00",
+        "network": "VISA",
+        "associationResponseCode": "000",
+        "responseMessage": "APPROVAL",
+        "avsResponse": {
+          "streetMatch": "NO_INPUT_DATA",
+          "postalCodeMatch": "NO_INPUT_DATA"
+        },
+        "securityCodeResponse": "NOT_CHECKED"
+      }
+    }
+  }
