@@ -104,4 +104,13 @@ curl --location --request POST 'https://cert.api.firstdata.com/gateway/v2/paymen
 
 //Below Key/Secret is for CI
 var key = 'gQ6KNIRDAH17798TKIoC6GWdQDT5aOeR';
-var secret = 'mV9qTfD705gIXKX';
+var secret = 'mV9qTfD705gIXKX';I
+
+{
+      "clientRequestId": "267e9f57-7939-4fc1-aba7-981f5a6a9e8f",
+      "apiTraceId": "rrt-04b773d2e97b8c8e8-b-ea-28044-19562868-1",
+      "requestStatus": "SUCCESS",
+      "orderId": "R-1bff3c85-ea03-47e0-99db-b9b35e76257e",
+      "paymentUrl": "https://test.ipg-online.com/connect/gateway/processing?storename=540995300&oid=R-1bff3c85-ea03-47e0-99db-b9b35e76257e&paymentUrlId=9ebe3e1f-7383-4813-9dc0-553375346c4c",
+      "transactionId": "84554909167"
+    }
