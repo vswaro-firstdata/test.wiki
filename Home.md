@@ -101,3 +101,7 @@ curl --location --request POST 'https://cert.api.firstdata.com/gateway/v2/paymen
         "country": "US"
     }
 }'
+
+//Below Key/Secret is for CI
+var key = 'gQ6KNIRDAH17798TKIoC6GWdQDT5aOeR';
+var secret = 'mV9qTfD705gIXKX';
